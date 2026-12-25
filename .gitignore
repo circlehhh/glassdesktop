@@ -1,5 +1,8 @@
 # 编译产物
 *.exe
+# 仅允许提交 1.1.0 两个打包目录中的已编译程序
+!1.1.0-有声音/MacBookDesktop.exe
+!1.1.0-无声音/MacBookDesktop.exe
 *.pdb
 *.dll
 bin/
@@ -22,3 +25,6 @@ desktop.ini
 .vscode/
 *.user
 *.zip
+# 仅允许提交根目录这两个 1.1.0 完整压缩包
+!glassdesktop-1.1.0-有声音.zip
+!glassdesktop-1.1.0-无声音.zip

@@ -1,0 +1,26 @@
+# 编译产物
+*.exe
+# 本目录发布用的已编译程序
+!MacBookDesktop.exe
+*.pdb
+*.dll
+bin/
+obj/
+
+# 运行时数据、日志、设置、备份（不要上传）
+settings.txt
+dock-items.txt
+log.txt
+*-debug.txt
+dock-click.txt
+backup/
+preview-cache/
+soundfx-sim.txt
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+*.user
+*.zip
